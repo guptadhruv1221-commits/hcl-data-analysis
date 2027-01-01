@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <button>Submit</button>
+        <button>Reset</button>
+        <button>Click Me</button>
+        <button>Download</button>
+        <button>ABESEC</button>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <button type="button">CSE-6</button>
+        <button type="button">ABESEC</button>
+        <input type="submit" value="SUBMIT">
+        <input type="reset" value="RESET">
+        <input type="button" value="Computer Science">
+    </form>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <button>Submit</button>
+        <button>Reset</button>
+        <button>Click Me</button>
+        <button>Download</button>
+        <button>ABESEC</button>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <button type="button">CSE-6</button>
+        <button type="button">ABESEC</button>
+        <input type="submit" value="SUBMIT">
+        <input type="reset" value="RESET">
+        <input type="button" value="Computer Science">
+    </form>
+</body>
+</html>
