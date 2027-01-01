@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile Card</title>
+  <!-- Font Awesome for the icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <!-- Replace 'photo.jpg' with your own image file -->
+    <img src="photo.jpg" alt="Shivam Mittal" class="profile-img">
+
+    <div class="name-banner">Shivam Mittal</div>
+
+    <ul class="details">
+      <li><i class="fa-solid fa-id-card"></i> Roll No: 12345</li>
+      <li><i class="fa-solid fa-graduation-cap"></i> Branch: CSE-AIML</li>
+      <li><i class="fa-solid fa-envelope"></i> Email: shivam@example.com</li>
+    </ul>
+
+    <hr>
+
+    <div class="about">
+      <h3>About Me</h3>
+      <p>Passionate about coding and learning new technologies.</p>
+    </div>
+  </div>
+
+</body>
+</html>
