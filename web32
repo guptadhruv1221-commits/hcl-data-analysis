@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #e9eff3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: #ffffff;
+  width: 340px;
+  padding: 25px 24px 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.profile-img {
+  display: block;
+  width: 140px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 0 auto 18px;
+  background-color: #dbe3e8;
+}
+
+.name-banner {
+  background-color: #7d8b99;
+  color: #ffffff;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.details {
+  list-style: none;
+  margin-bottom: 18px;
+}
+
+.details li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #4f5d6b;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.details i {
+  width: 22px;
+  text-align: center;
+  color: #5c6b7a;
+  font-size: 18px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #e1e7ec;
+  margin: 18px 0;
+}
+
+.about {
+  text-align: center;
+}
+
+.about h3 {
+  color: #4f5d6b;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.about p {
+  color: #667584;
+  font-size: 14.5px;
+  line-height: 1.5;
+}
